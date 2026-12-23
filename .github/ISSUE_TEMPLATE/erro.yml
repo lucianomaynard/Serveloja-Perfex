@@ -1,0 +1,24 @@
+name: Erro no módulo
+description: Algo não funcionou como deveria
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**Esta página é pública.** Não envie sua chave, CPF, dados de clientes, dados de cartão ou links de faturas. Confira também as imagens."
+  - type: input
+    id: versoes
+    attributes: { label: Versões, placeholder: "Módulo 2.3.8, Perfex 3.4.1, PHP 8.3" }
+    validations: { required: true }
+  - type: dropdown
+    id: meio
+    attributes: { label: Meio de pagamento, options: [Pix, Boleto, Cartão de crédito, Configuração ou instalação, Outro] }
+    validations: { required: true }
+  - type: textarea
+    id: problema
+    attributes: { label: O que aconteceu, description: Conte o passo a passo e copie a mensagem de erro. }
+    validations: { required: true }
+  - type: checkboxes
+    id: dados
+    attributes:
+      label: Confirmação
+      options: [{ label: Conferi que não há chave nem dados pessoais neste relato., required: true }]

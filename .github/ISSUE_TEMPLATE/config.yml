@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Conta, taxas e ativação
+    url: https://wa.me/5579996406766
+    about: Fale com o atendimento da Serveloja no WhatsApp.
+  - name: Falha de segurança
+    url: https://github.com/lucianomaynard/Serveloja-Perfex/blob/main/SECURITY.md
+    about: Não relate em público. Veja como avisar.

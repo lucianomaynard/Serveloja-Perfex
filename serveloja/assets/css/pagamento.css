@@ -1,0 +1,95 @@
+/* Serveloja — páginas de pagamento do cliente */
+.serveloja-pagamento { background: #f5f6f8; color: #2b2b2b; }
+.sl-caixa { max-width: 520px; margin: 32px auto 40px; background: #fff; border-radius: 12px; box-shadow: 0 6px 24px rgba(17, 24, 39, .08); padding: 24px 24px 12px; }
+.sl-logo { margin-bottom: 18px; }
+.sl-cabecalho { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-bottom: 16px; margin-bottom: 18px; border-bottom: 1px solid #eceef1; }
+.sl-rotulo { display: block; font-size: 12px; color: #6b7280; margin-bottom: 4px; }
+.sl-numero { font-weight: 600; font-size: 15px; }
+.sl-valor { display: block; font-size: 22px; font-weight: 700; color: #111827; white-space: nowrap; }
+.sl-metodos { display: grid; gap: 10px; margin-bottom: 16px; }
+.sl-metodo { display: flex; align-items: center; gap: 14px; border: 1.5px solid #e5e7eb; border-radius: 10px; padding: 12px 14px; cursor: pointer; font-weight: 400; margin: 0; transition: border-color .15s, background .15s; }
+.sl-metodo input { position: absolute; opacity: 0; pointer-events: none; }
+.sl-metodo i { font-size: 22px; width: 28px; text-align: center; color: #6b7280; }
+.sl-metodo strong { display: block; font-size: 15px; color: #111827; }
+.sl-metodo small { display: block; font-size: 12.5px; color: #6b7280; }
+.sl-metodo.ativo { border-color: #2563eb; background: #eff6ff; }
+.sl-metodo.ativo i { color: #2563eb; }
+.sl-dados { background: #f9fafb; border-radius: 10px; padding: 12px 14px 2px; margin-bottom: 16px; }
+.sl-dados-ajuda { font-size: 13px; color: #4b5563; }
+.sl-pagador { margin-bottom: 12px; }
+.sl-pagador + .sl-dados-ajuda { margin-top: 4px; padding-top: 12px; border-top: 1px solid #eceef1; }
+.sl-pagador-titulo { display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase; color: #6b7280; margin-bottom: 8px; }
+.sl-pagador dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; font-size: 14px; }
+.sl-pagador dt { font-weight: 400; color: #6b7280; }
+.sl-pagador dd { margin: 0; font-weight: 600; color: #111827; overflow-wrap: anywhere; }
+.sl-pagador-nota { font-size: 12.5px; color: #6b7280; margin: 10px 0 0; }
+.sl-pagador-linha { font-size: 13px; color: #4b5563; margin: -4px 0 12px; }
+.sl-pagador-linha i { color: #9ca3af; margin-right: 4px; }
+.sl-botao { border-radius: 10px; }
+.sl-abertas { margin-bottom: 18px; font-size: 13px; }
+.sl-aberta { display: block; border: 1px dashed #cbd5e1; border-radius: 8px; padding: 9px 12px; margin-top: 8px; color: #1f2937; }
+.sl-aberta small { color: #6b7280; margin-left: 6px; }
+.sl-titulo { font-weight: 600; margin: 0 0 12px; }
+.sl-passos { list-style: decimal; padding-left: 20px; color: #4b5563; font-size: 13.5px; }
+.sl-passos li { margin-bottom: 3px; }
+.sl-qrcode { text-align: center; margin: 16px 0; }
+.sl-qrcode img { max-width: 100%; height: auto; border: 1px solid #eceef1; border-radius: 8px; padding: 6px; background: #fff; }
+.sl-validade, .sl-nota { font-size: 13px; color: #6b7280; margin-top: 12px; }
+.sl-mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+.sl-aguardando { margin-top: 16px; font-size: 13.5px; color: #4b5563; display: flex; align-items: center; gap: 8px; }
+.sl-pulso { width: 10px; height: 10px; border-radius: 50%; background: #f59e0b; animation: sl-pulso 1.4s infinite; }
+@keyframes sl-pulso { 0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, .6); } 70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); } 100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); } }
+.sl-confirmado { margin-top: 16px; padding: 12px; border-radius: 8px; background: #ecfdf3; color: #067647; font-weight: 600; text-align: center; }
+.sl-separador { text-align: center; margin: 20px 0 6px; border-top: 1px solid #eceef1; line-height: 0; }
+.sl-separador span { background: #fff; padding: 0 10px; font-size: 12px; color: #6b7280; }
+.sl-com-icone { position: relative; }
+.sl-com-icone .form-control { padding-right: 96px; }
+.sl-bandeira { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); font-size: 11px; font-weight: 700; letter-spacing: .04em; color: #2563eb; pointer-events: none; }
+.sl-campos { margin-top: 4px; }
+.sl-voltar { margin: 18px 0 8px; font-size: 13.5px; }
+
+/* 2.3.3 — Outra pessoa vai pagar */
+.sl-terceiro-abrir { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; padding: 6px 12px; border: 1px solid #c7d2fe; border-radius: 999px; background: #fff; color: #3730a3; font-size: 13px; font-weight: 600; cursor: pointer; }
+.sl-terceiro-abrir:hover, .sl-terceiro-abrir:focus-visible { background: #eef2ff; outline: none; }
+.sl-terceiro-abrir--solto { margin: 0 0 12px; }
+.sl-pagador--terceiro .sl-campos { margin-top: 2px; }
+.sl-pagador--terceiro .form-group { margin-bottom: 10px; }
+.sl-terceiro-nome { font-weight: 600; color: #111827; }
+.sl-terceiro-voltar { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 0; border: 0; background: none; color: #2563eb; font-size: 13px; cursor: pointer; }
+.sl-terceiro-voltar:hover, .sl-terceiro-voltar:focus-visible { text-decoration: underline; outline: none; }
+.sl-doc-status { display: block; min-height: 16px; margin-top: 4px; font-size: 12px; }
+.sl-doc-status.ok { color: #067647; }
+.sl-doc-status.ok::before { content: "✓ "; }
+.sl-doc-status.erro { color: #b42318; }
+
+/* Rodapé (fora da caixa) */
+.sl-rodape { max-width: 640px; margin: 0 auto 36px; padding: 4px 8px 0; display: flex; flex-direction: column; align-items: center; gap: 22px; color: #64748b; line-height: 1.5; }
+.sl-selos { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 32px; margin: 0; padding: 0; list-style: none; }
+.sl-selo { display: flex; flex-direction: column; align-items: center; gap: 7px; min-width: 76px; }
+.sl-selo-icone { width: 38px; height: 38px; border-radius: 50%; background: #eff6ff; color: #2563eb; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+.sl-selo > span:last-child { font-size: 11px; font-weight: 600; letter-spacing: .4px; text-transform: uppercase; color: #1e293b; }
+.sl-intermediador { width: 100%; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; box-shadow: 0 1px 2px rgba(15, 23, 42, .04); padding: 14px 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 14px; }
+.sl-intermediador-texto { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.sl-intermediador p { margin: 0; font-size: 13px; }
+.sl-intermediador a { color: #2563eb; font-weight: 500; }
+.sl-intermediador-logo img { display: block; height: 24px; width: auto; }
+.sl-certificacoes { display: flex; gap: 8px; padding-left: 14px; border-left: 1px solid #e2e8f0; }
+.sl-certificacao { font-size: 10.5px; font-weight: 700; letter-spacing: .3px; color: #475569; background: #f1f5f9; border-radius: 6px; padding: 4px 8px; white-space: nowrap; }
+.sl-certificacao i { color: #16a34a; margin-right: 2px; }
+.sl-divisor { width: 40px; height: 1px; background: #e2e8f0; }
+.sl-legal, .sl-suporte { text-align: center; font-size: 11.5px; color: #94a3b8; line-height: 1.65; }
+.sl-legal p, .sl-suporte p { margin: 0 0 8px; }
+.sl-legal a, .sl-suporte a { color: #64748b; text-decoration: underline; text-underline-offset: 2px; }
+.sl-legal a:hover, .sl-suporte a:hover { color: #1e293b; }
+.sl-codigo-rotulo { margin: 12px 0 4px !important; }
+.sl-codigo { display: inline-block; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 11.5px; letter-spacing: .3px; background: #f1f5f9; color: #1e293b; padding: 4px 10px; border-radius: 6px; }
+.sl-copyright { margin: 0; text-align: center; font-size: 10.5px; color: #a3aebd; letter-spacing: .2px; }
+
+@media (max-width: 480px) {
+    .sl-rodape { padding: 8px 4px 0; gap: 20px; }
+    .sl-selos { gap: 12px 24px; }
+    .sl-intermediador { flex-direction: column; text-align: center; }
+    .sl-certificacoes { padding: 10px 0 0; border-left: 0; border-top: 1px solid #e2e8f0; width: 100%; justify-content: center; }
+    .sl-caixa { margin: 0 -15px; border-radius: 0; box-shadow: none; padding: 18px 16px 8px; }
+    .sl-valor { font-size: 19px; }
+}

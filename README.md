@@ -50,6 +50,8 @@ Valores de 23/12/2026. Vale sempre a [tabela completa no site](https://serveloja
 
 **Você precisa de:** Perfex CRM com HTTPS e cron ativo, faturas em reais (BRL) e uma conta Serveloja aprovada. O módulo foi testado nas versões 3.4.0 e 3.4.1 do Perfex.
 
+**Ainda não tem o Perfex CRM?** Compre a licença na loja oficial, o [CodeCanyon](https://codecanyon.net/item/perfex-powerful-open-source-crm/14013737). Ela é vendida à parte: o módulo da Serveloja é gratuito.
+
 ### 1. Pegue sua chave na Serveloja
 
 1. [Crie sua conta](https://web.serveloja.com.br/register?utm_source=github&utm_medium=readme&utm_campaign=perfex) e entre no painel.
